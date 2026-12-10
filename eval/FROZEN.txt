@@ -1,0 +1,9 @@
+Frozen: 2026-12-10 07:17 UTC
+Files: chunklab/text.py, chunklab/chunkers.py, chunklab/retrievers.py, chunklab/evaluate.py
+sha256: 6cfcc69c916cd135dc8036710412a3f251ca1d5e5783f2b742b8b07945e9fd12
+Recommended on dev (selection rule in chunklab/evaluate.py): sentence-pack-60 +title | bm25
+
+Frozen after development on the dev set (template pool A). The held-out set
+(data/pool_b.py: new domains, new wording, new layouts) was written after this
+point and scored once by eval/run_holdout.py. Any later change to these files
+changes the hash, and tests/test_reproduce.py will fail.

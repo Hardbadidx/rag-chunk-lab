@@ -1,0 +1,621 @@
+{
+ "recommended": "sentence-pack-60 +title | bm25",
+ "title_effect": {
+  "fixed-50 | tfidf": {
+   "dev": {
+    "without": 0.5306122448979592,
+    "with": 0.8775510204081632
+   },
+   "holdout": {
+    "without": 0.2691358024691358,
+    "with": 0.9703703703703703
+   }
+  },
+  "fixed-50 | bm25": {
+   "dev": {
+    "without": 0.5183673469387755,
+    "with": 0.8836734693877552
+   },
+   "holdout": {
+    "without": 0.2814814814814815,
+    "with": 0.9629629629629629
+   }
+  },
+  "fixed-100 | tfidf": {
+   "dev": {
+    "without": 0.7959183673469388,
+    "with": 0.9816326530612245
+   },
+   "holdout": {
+    "without": 0.7234567901234568,
+    "with": 0.9876543209876543
+   }
+  },
+  "fixed-100 | bm25": {
+   "dev": {
+    "without": 0.789795918367347,
+    "with": 0.9877551020408163
+   },
+   "holdout": {
+    "without": 0.7160493827160493,
+    "with": 0.9876543209876543
+   }
+  },
+  "fixed-200 | tfidf": {
+   "dev": {
+    "without": 0.9612244897959183,
+    "with": 1.0
+   },
+   "holdout": {
+    "without": 0.9975308641975309,
+    "with": 0.9975308641975309
+   }
+  },
+  "fixed-200 | bm25": {
+   "dev": {
+    "without": 0.9571428571428572,
+    "with": 0.9979591836734694
+   },
+   "holdout": {
+    "without": 0.9975308641975309,
+    "with": 0.9975308641975309
+   }
+  },
+  "overlap-100/50 | tfidf": {
+   "dev": {
+    "without": 0.8571428571428571,
+    "with": 0.9918367346938776
+   },
+   "holdout": {
+    "without": 0.725925925925926,
+    "with": 1.0
+   }
+  },
+  "overlap-100/50 | bm25": {
+   "dev": {
+    "without": 0.8571428571428571,
+    "with": 0.9959183673469387
+   },
+   "holdout": {
+    "without": 0.7234567901234568,
+    "with": 1.0
+   }
+  },
+  "overlap-200/100 | tfidf": {
+   "dev": {
+    "without": 0.9857142857142858,
+    "with": 1.0
+   },
+   "holdout": {
+    "without": 1.0,
+    "with": 1.0
+   }
+  },
+  "overlap-200/100 | bm25": {
+   "dev": {
+    "without": 0.9857142857142858,
+    "with": 0.9979591836734694
+   },
+   "holdout": {
+    "without": 1.0,
+    "with": 1.0
+   }
+  },
+  "sentence | tfidf": {
+   "dev": {
+    "without": 0.2836734693877551,
+    "with": 0.5183673469387755
+   },
+   "holdout": {
+    "without": 0.044444444444444446,
+    "with": 0.3358024691358025
+   }
+  },
+  "sentence | bm25": {
+   "dev": {
+    "without": 0.3040816326530612,
+    "with": 0.6795918367346939
+   },
+   "holdout": {
+    "without": 0.04197530864197531,
+    "with": 0.5209876543209877
+   }
+  },
+  "sentence-pack-60 | tfidf": {
+   "dev": {
+    "without": 0.5816326530612245,
+    "with": 0.9224489795918367
+   },
+   "holdout": {
+    "without": 0.4074074074074074,
+    "with": 0.9901234567901235
+   }
+  },
+  "sentence-pack-60 | bm25": {
+   "dev": {
+    "without": 0.5897959183673469,
+    "with": 0.9510204081632653
+   },
+   "holdout": {
+    "without": 0.39753086419753086,
+    "with": 0.9851851851851852
+   }
+  },
+  "sentence-pack-60+1 | tfidf": {
+   "dev": {
+    "without": 0.6020408163265306,
+    "with": 0.9183673469387755
+   },
+   "holdout": {
+    "without": 0.39012345679012345,
+    "with": 1.0
+   }
+  },
+  "sentence-pack-60+1 | bm25": {
+   "dev": {
+    "without": 0.5918367346938775,
+    "with": 0.9163265306122449
+   },
+   "holdout": {
+    "without": 0.4024691358024691,
+    "with": 1.0
+   }
+  },
+  "paragraph | tfidf": {
+   "dev": {
+    "without": 0.4142857142857143,
+    "with": 0.7571428571428571
+   },
+   "holdout": {
+    "without": 0.10617283950617284,
+    "with": 0.9061728395061729
+   }
+  },
+  "paragraph | bm25": {
+   "dev": {
+    "without": 0.43673469387755104,
+    "with": 0.7857142857142857
+   },
+   "holdout": {
+    "without": 0.11604938271604938,
+    "with": 0.9209876543209876
+   }
+  }
+ },
+ "by_domain": {
+  "dev": {
+   "sentence-pack-60 +title | bm25": {
+    "IT runbook": {
+     "hits": 139,
+     "n": 140
+    },
+    "product sheet": {
+     "hits": 190,
+     "n": 210
+    },
+    "staff handbook": {
+     "hits": 137,
+     "n": 140
+    }
+   },
+   "fixed-100 +title | bm25": {
+    "IT runbook": {
+     "hits": 139,
+     "n": 140
+    },
+    "product sheet": {
+     "hits": 205,
+     "n": 210
+    },
+    "staff handbook": {
+     "hits": 140,
+     "n": 140
+    }
+   },
+   "overlap-200/100 | bm25": {
+    "IT runbook": {
+     "hits": 134,
+     "n": 140
+    },
+    "product sheet": {
+     "hits": 210,
+     "n": 210
+    },
+    "staff handbook": {
+     "hits": 139,
+     "n": 140
+    }
+   },
+   "sentence-pack-60 | bm25": {
+    "IT runbook": {
+     "hits": 73,
+     "n": 140
+    },
+    "product sheet": {
+     "hits": 129,
+     "n": 210
+    },
+    "staff handbook": {
+     "hits": 87,
+     "n": 140
+    }
+   }
+  },
+  "holdout": {
+   "sentence-pack-60 +title | bm25": {
+    "council FAQ": {
+     "hits": 99,
+     "n": 105
+    },
+    "course handbook": {
+     "hits": 160,
+     "n": 160
+    },
+    "insurance plan": {
+     "hits": 140,
+     "n": 140
+    }
+   },
+   "fixed-100 +title | bm25": {
+    "council FAQ": {
+     "hits": 103,
+     "n": 105
+    },
+    "course handbook": {
+     "hits": 159,
+     "n": 160
+    },
+    "insurance plan": {
+     "hits": 138,
+     "n": 140
+    }
+   },
+   "overlap-200/100 | bm25": {
+    "council FAQ": {
+     "hits": 105,
+     "n": 105
+    },
+    "course handbook": {
+     "hits": 160,
+     "n": 160
+    },
+    "insurance plan": {
+     "hits": 140,
+     "n": 140
+    }
+   },
+   "sentence-pack-60 | bm25": {
+    "council FAQ": {
+     "hits": 37,
+     "n": 105
+    },
+    "course handbook": {
+     "hits": 58,
+     "n": 160
+    },
+    "insurance plan": {
+     "hits": 66,
+     "n": 140
+    }
+   }
+  }
+ },
+ "misses": {
+  "dev": [
+   {
+    "id": "prod-01-q3",
+    "question": "How big a room is the Tandem M800 suitable for?",
+    "answer": "25 square metres",
+    "rank": 7,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Tandem M800 air purifier: product sheet",
+    "top_chunk": "Do not cover the air inlet or outlet."
+   },
+   {
+    "id": "prod-02-q5",
+    "question": "What is the wattage of the Lumo X800?",
+    "answer": "300 W",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Lumo X800 robot vacuum: product sheet",
+    "top_chunk": "Lumo X800 robot vacuum: product sheet\n\nOverview\nThe Lumo X800 is a robot vacuum for homes and small offices. Three preset modes cover everyday use, quiet nights and a short boost. It was launched in 2025 and is sold in three colours. Settings are kept in memory after a power cut. A soft chime confirms each button press.\n\nBattery"
+   },
+   {
+    "id": "prod-05-q1",
+    "question": "When was the Kestrel K400 launched?",
+    "answer": "2025",
+    "rank": 9,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Kestrel K400 air purifier: product sheet",
+    "top_chunk": "Kestrel K400 air purifier: product sheet\n\nOverview\nThe Kestrel K400 is an air purifier for homes and small offices. A companion app lets you set schedules and check the status from your phone. The housing is made from recycled plastic and brushed aluminium. This sheet lists the main specifications, care steps and warranty terms."
+   },
+   {
+    "id": "prod-08-q2",
+    "question": "How much water does the Lumo X200 hold?",
+    "answer": "1.0 litres",
+    "rank": 9,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Pebble X200 dehumidifier: product sheet",
+    "top_chunk": "Pebble X200 dehumidifier: product sheet\n\nOverview\nThe Pebble X200 is a dehumidifier for homes and small offices. This model first went on sale in 2022.\n\nPerformance\nPebble X200 removes up to 10 litres of moisture per day.\n\nWater tank\nThe tank holds 3 litres and switches the unit off when full. Settings are kept in memory after a power cut."
+   },
+   {
+    "id": "prod-08-q6",
+    "question": "How loud is the Lumo X200 on its lowest setting?",
+    "answer": "28 dB",
+    "rank": null,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Lumo X200 cordless kettle: product sheet",
+    "top_chunk": "Lumo X200 cordless kettle: product sheet\n\nOverview\nThe Lumo X200 is a cordless kettle for homes and small offices. This sheet lists the main specifications, care steps and warranty terms. The housing is made from recycled plastic and brushed aluminium. Lumo X200 first went on sale in 2025. Leave at least thirty centimetres of space around the unit."
+   },
+   {
+    "id": "prod-10-q7",
+    "question": "How long is the Orbit S300 guaranteed for?",
+    "answer": "2-year",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Orbit S300 robot vacuum: product sheet",
+    "top_chunk": "Stand the unit on a flat, stable surface.\n\nBattery\nOn one charge, the Orbit S300 cleans for 120 minutes. Orbit S300 recharges fully in 4 hours. Firmware updates are installed through the companion app.\n\nSpecifications\nIt weighs 7.4 kg. Keep the original packaging for at least the first month. Always unplug the unit before cleaning it."
+   },
+   {
+    "id": "prod-11-q6",
+    "question": "How quiet is the Lumo M500 at night?",
+    "answer": "28 dB",
+    "rank": null,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Lumo R300 cordless kettle: product sheet",
+    "top_chunk": "Lumo R300 cordless kettle: product sheet\n\nOverview\nThe Lumo R300 is a cordless kettle for homes and small offices. The housing is made from recycled plastic and brushed aluminium. The design focuses on simple controls and easy cleaning. Three preset modes cover everyday use, quiet nights and a short boost."
+   },
+   {
+    "id": "prod-12-q4",
+    "question": "What is the weight of the Orbit X800?",
+    "answer": "5.1 kg",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Orbit X800 cordless kettle: product sheet",
+    "top_chunk": "Orbit X800 cordless kettle: product sheet\n\nOverview\nThe Orbit X800 is a cordless kettle for homes and small offices. It was designed with feedback from more than two hundred early testers. A companion app lets you set schedules and check the status from your phone. Orbit X800 first went on sale in 2021.\n\nCapacity"
+   },
+   {
+    "id": "prod-12-q6",
+    "question": "What is the noise level of the Orbit X800?",
+    "answer": "36 dB",
+    "rank": null,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Orbit X800 cordless kettle: product sheet",
+    "top_chunk": "Orbit X800 cordless kettle: product sheet\n\nOverview\nThe Orbit X800 is a cordless kettle for homes and small offices. It was designed with feedback from more than two hundred early testers. A companion app lets you set schedules and check the status from your phone. Orbit X800 first went on sale in 2021.\n\nCapacity"
+   },
+   {
+    "id": "prod-13-q6",
+    "question": "What is the noise level of the Tandem S600?",
+    "answer": "32 dB",
+    "rank": 8,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Tandem S600 air purifier: product sheet",
+    "top_chunk": "Tandem S600 air purifier: product sheet\n\nOverview\nThe Tandem S600 is an air purifier for homes and small offices. Tandem S600 first went on sale in 2025. The control panel locks after thirty seconds without input. Keep the original packaging for at least the first month.\n\nFilters\nReplace the main filter every 12 months of daily use."
+   },
+   {
+    "id": "prod-15-q1",
+    "question": "When did the Tandem K700 first go on sale?",
+    "answer": "2021",
+    "rank": 7,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Tandem K700 dehumidifier: product sheet",
+    "top_chunk": "Spare parts can be ordered from authorised dealers.\n\nSpecifications\nIt weighs 8.3 kg. Tandem K700 draws 65 W at full power. The control panel locks after thirty seconds without input. Tandem K700 produces 28 dB on its quietest setting.\n\nWarranty\nIt is covered by a 2-year warranty on parts and labour."
+   },
+   {
+    "id": "prod-15-q2",
+    "question": "What is the daily extraction rate of the Tandem K700?",
+    "answer": "20 litres",
+    "rank": 8,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Tandem K700 dehumidifier: product sheet",
+    "top_chunk": "Spare parts can be ordered from authorised dealers.\n\nSpecifications\nIt weighs 8.3 kg. Tandem K700 draws 65 W at full power. The control panel locks after thirty seconds without input. Tandem K700 produces 28 dB on its quietest setting.\n\nWarranty\nIt is covered by a 2-year warranty on parts and labour."
+   },
+   {
+    "id": "prod-16-q5",
+    "question": "How many watts does the Kestrel R500 consume?",
+    "answer": "2200 W",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Kestrel R500 cordless kettle: product sheet",
+    "top_chunk": "Kestrel R500 was launched in 2024 and is sold in three colours. A soft chime confirms each button press.\n\nCapacity\nThe jug has a capacity of 1.7 litres.\n\nPerformance\nThe unit boils a full jug in about 4 minutes. A soft chime confirms each button press.\n\nSpecifications\nKestrel R500 has a weight of 6.7 kg."
+   },
+   {
+    "id": "prod-17-q4",
+    "question": "How heavy is the Orbit R500?",
+    "answer": "5.0 kg",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Orbit R500 air purifier: product sheet",
+    "top_chunk": "Orbit R500 air purifier: product sheet\n\nOverview\nThe Orbit R500 is an air purifier for homes and small offices. The design focuses on simple controls and easy cleaning. It was designed with feedback from more than two hundred early testers. Orbit R500 was launched in 2019 and is sold in three colours."
+   },
+   {
+    "id": "prod-17-q5",
+    "question": "How many watts does the Orbit R500 consume?",
+    "answer": "18 W",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Orbit R500 air purifier: product sheet",
+    "top_chunk": "Orbit R500 air purifier: product sheet\n\nOverview\nThe Orbit R500 is an air purifier for homes and small offices. The design focuses on simple controls and easy cleaning. It was designed with feedback from more than two hundred early testers. Orbit R500 was launched in 2019 and is sold in three colours."
+   },
+   {
+    "id": "prod-19-q6",
+    "question": "How loud is the Orbit X200 on its lowest setting?",
+    "answer": "36 dB",
+    "rank": 8,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Orbit X200 dehumidifier: product sheet",
+    "top_chunk": "Orbit X200 dehumidifier: product sheet\n\nOverview\nThe Orbit X200 is a dehumidifier for homes and small offices. It first went on sale in 2022.\n\nPerformance\nOrbit X200 removes up to 20 litres of moisture per day. The control panel locks after thirty seconds without input.\n\nWater tank\nIt has a 3 litres water tank.\n\nSpecifications"
+   },
+   {
+    "id": "prod-22-q2",
+    "question": "How long does the Pebble M500 battery last?",
+    "answer": "90 minutes",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Pebble M500 robot vacuum: product sheet",
+    "top_chunk": "Pebble M500 robot vacuum: product sheet\n\nOverview\nThe Pebble M500 is a robot vacuum for homes and small offices. The housing is made from recycled plastic and brushed aluminium. The design focuses on simple controls and easy cleaning. It was designed with feedback from more than two hundred early testers. It first went on sale in 2022.\n\nBattery"
+   },
+   {
+    "id": "prod-25-q6",
+    "question": "How quiet is the Lumo S400 at night?",
+    "answer": "41 dB",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Lumo R300 cordless kettle: product sheet",
+    "top_chunk": "Lumo R300 cordless kettle: product sheet\n\nOverview\nThe Lumo R300 is a cordless kettle for homes and small offices. The housing is made from recycled plastic and brushed aluminium. The design focuses on simple controls and easy cleaning. Three preset modes cover everyday use, quiet nights and a short boost."
+   },
+   {
+    "id": "prod-27-q2",
+    "question": "What is the daily extraction rate of the Lumo S800?",
+    "answer": "25 litres",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Lumo S800 dehumidifier: product sheet",
+    "top_chunk": "Firmware updates are installed through the companion app. Lumo S800 produces 36 dB on its quietest setting. Use only accessories approved by the manufacturer. Keep the original packaging for at least the first month. The indicator light turns amber when service is due.\n\nWarranty\nThe 1-year warranty starts on the date of purchase."
+   },
+   {
+    "id": "prod-28-q1",
+    "question": "When did the Lumo R300 first go on sale?",
+    "answer": "2019",
+    "rank": 10,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Lumo R300 cordless kettle: product sheet",
+    "top_chunk": "Lumo R300 has a weight of 3.3 kg. It draws 2200 W at full power. Do not place the unit near open flames or heaters. Settings are kept in memory after a power cut. The noise level is 32 dB in night mode. See the quick-start card in the box for the first-time setup.\n\nWarranty"
+   },
+   {
+    "id": "hr-08-q4",
+    "question": "How much warning must I give before leaving Silverbirch Schools?",
+    "answer": "4 weeks",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Silverbirch Schools employee handbook: leave and working time",
+    "top_chunk": "Managers should respond to requests within five working days.\n\nExpenses\nExpense claims must be submitted within 14 days of the purchase. Local law takes priority if it gives you more. Keep a copy of any approval you receive. Speak to your line manager first if you have questions about this policy. Exceptions need written approval from a director.\n\nParental leave"
+   },
+   {
+    "id": "hr-18-q4",
+    "question": "How much warning must I give before leaving Northgate Legal?",
+    "answer": "8 weeks",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Northgate Legal employee handbook: leave and working time",
+    "top_chunk": "Speak to your line manager first if you have questions about this policy. Keep a copy of any approval you receive. Local law takes priority if it gives you more.\n\nExpenses\nExpense claims must be submitted within 45 days of the purchase. Speak to your line manager first if you have questions about this policy."
+   },
+   {
+    "id": "hr-20-q7",
+    "question": "What does Cobalt Telecom provide for new parents?",
+    "answer": "20 weeks",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Cobalt Telecom employee handbook: leave and working time",
+    "top_chunk": "Cobalt Telecom employee handbook: leave and working time\n\nAbout this handbook\nThis handbook explains the leave and working-time rules at Cobalt Telecom. Unpaid leave may be granted in special circumstances. Managers should respond to requests within five working days. Speak to your line manager first if you have questions about this policy.\n\nAnnual leave"
+   },
+   {
+    "id": "it-18-q6",
+    "question": "When can catalog-api be deployed?",
+    "answer": "08:00 and 14:00",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Runbook: the catalog-api service",
+    "top_chunk": "Runbook: the catalog-api service\n\nPurpose\nThis runbook covers day-to-day operation of catalog-api. Record every manual step in the change log.\n\nOwnership\nThe catalog-api service is owned by the Messaging team. Use the shared dashboard rather than ad hoc queries. Ask for a second reviewer on risky changes. The catalog-api service listens on port 9711. All times are in UTC."
+   }
+  ],
+  "holdout": [
+   {
+    "id": "town-02-q5",
+    "question": "What are the opening hours of the Kembang Hill central library?",
+    "answer": "8am to 5pm on weekdays",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Kembang Hill Council: frequently asked questions",
+    "top_chunk": "Q: How much is a resident parking permit?\nA: A permit costs RM 60 per year. Most forms can be completed online.\n\nBuilding and renovation\nQ: How long does a renovation permit take?\nA: Most applications are decided within 45 working days. Please have your account number ready when you call.\n\nLibraries\nQ: When is the central library open?"
+   },
+   {
+    "id": "town-03-q5",
+    "question": "What are the opening hours of the Westmere central library?",
+    "answer": "10am to 8pm every day",
+    "rank": null,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Westmere Council: frequently asked questions",
+    "top_chunk": "Q: How much is a resident parking permit?\nA: A permit costs RM 150 per year. Payments can be made by card or online banking.\n\nBuilding and renovation\nQ: How long does a renovation permit take?\nA: Most applications are decided within 21 working days.\n\nLibraries\nQ: When is the central library open?"
+   },
+   {
+    "id": "town-04-q5",
+    "question": "What are the opening hours of the Sungai Lima central library?",
+    "answer": "9am to 6pm, Monday to Saturday",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Sungai Lima Council: frequently asked questions",
+    "top_chunk": "Sungai Lima Council: frequently asked questions\n\nAbout these answers\nThese answers cover the most common questions from Sungai Lima residents. Opening hours may change on public holidays. Please have your account number ready when you call.\n\nWaste and recycling\nQ: When is household rubbish collected?\nA: General waste is collected every Friday.\nQ: How often is recycling picked up?"
+   },
+   {
+    "id": "town-09-q5",
+    "question": "What are the opening hours of the Corran Bay central library?",
+    "answer": "9am to 6pm, Monday to Saturday",
+    "rank": 6,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Corran Bay Council: frequently asked questions",
+    "top_chunk": "Corran Bay Council: frequently asked questions\n\nAbout these answers\nThese answers cover the most common questions from Corran Bay residents. Opening hours may change on public holidays.\n\nWaste and recycling\nQ: When is household rubbish collected?\nA: General waste is collected every Monday. Large items need a separate booking.\nQ: How often is recycling picked up?"
+   },
+   {
+    "id": "town-12-q4",
+    "question": "How long does Hollin Cross take to approve a renovation permit?",
+    "answer": "45 working days",
+    "rank": null,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Hollin Cross Council: frequently asked questions",
+    "top_chunk": "Q: How often is recycling picked up?\nA: Recycling goes out every week. Opening hours may change on public holidays.\n\nParking\nQ: How much is a resident parking permit?\nA: A permit costs RM 60 per year. Opening hours may change on public holidays.\n\nBuilding and renovation\nQ: How long does a renovation permit take?"
+   },
+   {
+    "id": "town-13-q4",
+    "question": "How long does Batu Indah take to approve a renovation permit?",
+    "answer": "21 working days",
+    "rank": null,
+    "context": "needs-context",
+    "wording": "different wording",
+    "top_chunk_doc": "Batu Indah Council: frequently asked questions",
+    "top_chunk": "Q: How often is recycling picked up?\nA: Recycling goes out every two weeks. Please have your account number ready when you call.\n\nParking\nQ: How much is a resident parking permit?\nA: A permit costs RM 150 per year. Most forms can be completed online.\n\nBuilding and renovation\nQ: How long does a renovation permit take?"
+   }
+  ]
+ },
+ "vs_best_in_budget": {
+  "dev": {
+   "best": "sentence-pack-60 +title | bm25",
+   "only_recommended_hits": 0,
+   "only_best_hits": 0
+  },
+  "holdout": {
+   "best": "sentence-pack-60+1 +title | bm25",
+   "only_recommended_hits": 0,
+   "only_best_hits": 6
+  }
+ }
+}
