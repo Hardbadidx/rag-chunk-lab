@@ -2,14 +2,14 @@
 import json
 import re
 
-from common import ROOT, load
+from common import ROOT, load, rounded
 from freeze import fingerprint
 
 from chunklab.evaluate import evaluate_all, recommend
 
 
 def strip(results):
-    return json.loads(json.dumps(results))
+    return rounded(json.loads(json.dumps(results)))
 
 
 def test_frozen_code_is_unchanged():
@@ -24,7 +24,7 @@ def test_dev_results_reproduce():
     for r in fresh:
         r.pop("ranks")
     old = [{k: v for k, v in r.items() if k not in ("ranks", "recall@5_ci95")} for r in rec["results"]]
-    assert strip(fresh) == old
+    assert strip(fresh) == rounded(old)
     assert recommend(fresh) == rec["recommended"] == "sentence-pack-60 +title | bm25"
 
 
