@@ -1,0 +1,2 @@
+# chunklab itself needs only the Python standard library. pytest runs the tests.
+pytest>=7
