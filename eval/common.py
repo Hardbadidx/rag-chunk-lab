@@ -23,3 +23,19 @@ def table(results, keys=("recall@1", "recall@3", "recall@5", "mrr", "context_wor
         lines.append(f"{r['config']:34s} " + " ".join(
             f"{r[k]:9.1f}" if k == "context_words" else f"{r[k]:9.3f}" for k in keys))
     return "\n".join(lines)
+
+
+def rounded(obj, nd: int = 10):
+    """Round every float, so results compare equal across Python versions.
+
+    Python 3.12 made sum() of floats more precise, so averages such as MRR can
+    differ in the 16th digit between Python 3.10 and 3.13. Ten decimals is far
+    beyond anything reported.
+    """
+    if isinstance(obj, float):
+        return round(obj, nd)
+    if isinstance(obj, dict):
+        return {k: rounded(v, nd) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple)):
+        return [rounded(v, nd) for v in obj]
+    return obj

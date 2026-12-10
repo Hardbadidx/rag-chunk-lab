@@ -7,7 +7,7 @@ import json
 import sys
 from datetime import datetime, timezone
 
-from common import ROOT, dump, load, table
+from common import ROOT, dump, load, rounded, table
 from freeze import fingerprint
 
 from chunklab.evaluate import bootstrap_ci, evaluate_all
@@ -36,7 +36,7 @@ def compute():
 
 
 def strip(d):
-    return {k: v for k, v in d.items() if k != "recorded_at"}
+    return rounded({k: v for k, v in d.items() if k != "recorded_at"})
 
 
 def main():
